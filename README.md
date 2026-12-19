@@ -44,9 +44,8 @@
 
 <p align="center">
   <img src="docs/xbox/first-run.jpg" alt="First start on the Xbox: Getting Fallout ready" width="49%">
-  <img src="docs/xbox/setup-tool.png" alt="The optional Windows setup tool" width="35%">
 </p>
-<p align="center"><sub>Left: the first start on the console sets everything up. Right: the optional PC tool does the same on a Windows PC.</sub></p>
+<p align="center"><sub>The first start on the console sets everything up.</sub></p>
 
 ---
 
@@ -80,19 +79,17 @@ Direct3D graphics.
 - An **Xbox Series X or Series S** in **Developer Mode** (the free Xbox Dev Mode app from the Microsoft Store).
 - Your own **Fallout** and **Fallout 2** (Steam, GOG or Epic).
 - A **USB drive** (FAT32, exFAT or NTFS) with about 3 GB free.
-- Internet on the console for the first start, **or** a Windows PC to run the setup tool.
+- Internet on the console for the first start.
 
 ## 🚀 Installation
 
 1. On the console, open **Dev Home** and turn on the **Device Portal** (Remote Access Settings).
 2. Download **Fallout1in2_x64.appx** from [Releases](https://github.com/skitzellez/Fallout1in2-Xbox/releases/latest)
-   and install it from the Device Portal (**Add** under My games & apps).
+   and install it from the Device Portal (**Add** under My games & apps). If it asks for a dependency, add
+   **Microsoft.VCLibs.x64.14.00.appx** from the same page.
 3. In **Dev Home**, highlight the app, press **Menu → View details**, and set **App type** to **Game**.
-4. Get the games onto a USB drive, one of two ways:
-   - **The easy way:** copy your **Fallout** and **Fallout 2** game folders to the top of the USB drive
-     (for example `E:\Fallout` and `E:\Fallout 2`). The console does the rest on first start.
-   - **With a Windows PC:** download **Fallout1in2-Setup.zip**, unzip it and run **Fallout 1in2 Setup.exe**.
-     It finds your games, lets you pick the drive and extras, and builds a ready-to-play `Fallout` folder.
+4. Copy your **Fallout** and **Fallout 2** game folders to the top of a USB drive
+   (for example `E:\Fallout` and `E:\Fallout 2`). The console does the rest on first start.
 5. Plug the drive into the Xbox and start **Fallout 1in2**.
 
 ## 🎮 Controls
